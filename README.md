@@ -25,8 +25,8 @@ This repository delivers an end-to-end data science and web analytics solution c
 
 | Interface | Description | Access / Location |
 | :--- | :--- | :--- |
-| **Streamlit Web App** | 6-Page Interactive Analytics Portal | `http://localhost:8501` (Run via `streamlit run app.py`) |
-| **Jupyter Notebook** | Full EDA & Modeling Pipeline | [`notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb`](notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb) |
+| **Streamlit Web App** | 6-Page Interactive Analytics Portal | `http://localhost:8501` (Run via `streamlit run Nassau_Candy/app.py`) |
+| **Jupyter Notebook** | Full EDA & Modeling Pipeline | [`Nassau_Candy/notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb`](notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb) |
 | **Executive Whitepaper** | Stakeholder & Policy Report | [`docs/Nassau_Candy_Logistics_Executive_Report.md`](docs/Nassau_Candy_Logistics_Executive_Report.md) |
 
 ---
@@ -138,7 +138,7 @@ Nassau Candy routes products deterministically from 5 specialized production fac
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/Nassau-Candy-Shipping-Analysis.git
+   git clone https://github.com/mansipujara01/Nassau-Candy-Shipping-Analysis.git
    cd Nassau-Candy-Shipping-Analysis
    ```
 
@@ -153,12 +153,12 @@ Nassau Candy routes products deterministically from 5 specialized production fac
 
 3. **Install dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install -r Nassau_Candy/requirements.txt
    ```
 
 4. **Launch the application:**
    ```bash
-   streamlit run app.py
+   streamlit run Nassau_Candy/app.py
    ```
    Open your browser at `http://localhost:8501`.
 
@@ -168,7 +168,7 @@ Nassau Candy routes products deterministically from 5 specialized production fac
 
 1. Upload this repository to your GitHub account.
 2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **Create app**, select your `Nassau-Candy-Shipping-Analysis` repository, set branch to `main`, and set Main file path to `app.py`.
+3. Click **Create app**, select your `Nassau-Candy-Shipping-Analysis` repository, set branch to `main`, and set Main file path to 'Nassau_Candy/app.py'.
 4. Click **Deploy!** — your dashboard will be live 24/7 on a public `*.streamlit.app` URL.
 
 ---
@@ -209,8 +209,8 @@ Nassau-Candy-Shipping-Analysis/
 
 **Supply Chain Data Analytics & BI Project**  
 *Nassau Candy Logistics Intelligence Portfolio*  
-- **Documentation:** Available in [`docs/Nassau_Candy_Logistics_Executive_Report.md`](docs/Nassau_Candy_Logistics_Executive_Report.md)  
-- **Analysis Notebook:** Available in [`notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb`](notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb)  
+- **Documentation:** Available in [`docs/Nassau_Candy_Logistics_Executive_Report.md`](Nassau_Candy/docs/Nassau_Candy_Logistics_Executive_Report.md)  
+- **Analysis Notebook:** Available in [`notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb`](Nassau_Candy/notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb)  
 
 ---
 
