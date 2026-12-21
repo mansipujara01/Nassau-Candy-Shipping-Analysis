@@ -25,10 +25,11 @@ This repository delivers an end-to-end data science and web analytics solution c
 
 | Interface | Description | Access / Location |
 | :--- | :--- | :--- |
-| **Streamlit Web App** | 6-Page Interactive Analytics Portal | `http://localhost:8501` (Run via `streamlit run Nassau_Candy/app.py`) |
+| **Live Streamlit Web App** | 6-Page Interactive Analytics Portal | [ncd-shipping-routes.streamlit.app](https://ncd-shipping-routes.streamlit.app/) |
+| **Research Paper (Read Online)** | Complete Empirical Paper & Simulations | [`Nassau_Candy/docs/Nassau_Candy_Research_Paper.md`](Nassau_Candy/docs/Nassau_Candy_Research_Paper.md) |
+| **Research Paper (Word `.docx`)** | Formatted Microsoft Word Document | [`Nassau_Candy/docs/Nassau_Candy_Research_Paper.docx`](Nassau_Candy/docs/Nassau_Candy_Research_Paper.docx) |
 | **Jupyter Notebook** | Full EDA & Modeling Pipeline | [`Nassau_Candy/notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb`](Nassau_Candy/notebooks/Nassau_Candy_Shipping_Analytics_EDA.ipynb) |
 | **Executive Whitepaper** | Stakeholder & Policy Report | [`Nassau_Candy/docs/Nassau_Candy_Logistics_Executive_Report.md`](Nassau_Candy/docs/Nassau_Candy_Logistics_Executive_Report.md) |
-
 ---
 
 ## 📊 Key Operational Metrics (At a Glance)
